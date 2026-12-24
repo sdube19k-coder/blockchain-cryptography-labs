@@ -1,0 +1,20 @@
+{
+  "name": "blockchain-crypto-labs-modules-07-08",
+  "version": "1.0.0",
+  "description": "Modules 7 and 8: public-key cryptography, signatures, identity and PKI practical teaching labs",
+  "scripts": {
+    "test": "node verify-labs.mjs",
+    "test:public-key": "node verify-labs.mjs 07",
+    "test:pki": "node verify-labs.mjs 08"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@noble/curves": "1.9.7",
+    "@noble/hashes": "1.8.0",
+    "@scure/btc-signer": "2.0.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24.7.0"
+  }
+}
